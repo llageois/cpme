@@ -1,0 +1,6 @@
+*.zip
+*.lock
+*-lock.json
+*/.vscode
+api/vendor/
+web/node_modules/
